@@ -60,7 +60,8 @@
     }
 
     .font-mono {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      letter-spacing: -0.02em;
     }
 
     .glass-card {
@@ -170,7 +171,7 @@
   <div id="app-container" class="w-full min-h-screen flex flex-col md:flex-row hidden">
 
     <!-- BARRA LATERAL (SIDEBAR) CONTRAÍBLE (Visible en Desktop, en móvil se usa barra inferior táctil) -->
-    <aside id="main-sidebar" class="hidden md:flex md:w-64 border-r p-4 flex-col justify-between shrink-0 transition-all duration-300" style="background-color: var(--bg-sidebar); border-color: var(--border-color);">
+    <aside id="main-sidebar" class="hidden md:flex md:w-64 h-screen sticky top-0 overflow-y-auto no-scrollbar border-r p-4 flex-col justify-between shrink-0 transition-all duration-300" style="background-color: var(--bg-sidebar); border-color: var(--border-color);">
       <div class="space-y-6">
         
         <!-- Logo Header -->
@@ -251,27 +252,12 @@
 
       </div>
 
-      <!-- Footer: Botón Contraer Panel & Perfil de Usuario -->
-      <div class="pt-4 border-t space-y-3" style="border-color: var(--border-color);">
-        <button onclick="toggleSidebar()" id="btn-toggle-sidebar" class="sidebar-item w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-sub hover:text-main hover:bg-black/5 dark:hover:bg-white/5 transition" title="Contraer o expandir barra lateral">
+      <!-- Footer: Botón Contraer Panel (Perfil unificado en el círculo superior) -->
+      <div class="pt-4 border-t" style="border-color: var(--border-color);">
+        <button onclick="toggleSidebar()" id="btn-toggle-sidebar" class="sidebar-item w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-sub hover:text-main hover:bg-black/5 dark:hover:bg-white/5 transition cursor-pointer" title="Contraer o expandir barra lateral">
           <svg id="icon-sidebar-collapse" class="w-4 h-4 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 19l-7-7 7-7m8 14l-7-7 7-7"/></svg>
           <span class="sidebar-text font-medium" id="sidebar-toggle-text">Contraer</span>
         </button>
-
-        <div class="flex items-center justify-between pt-1">
-          <div class="flex items-center gap-3 overflow-hidden">
-            <div class="w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-inner">
-              <span id="sidebar-avatar-initials">EJ</span>
-            </div>
-            <div class="sidebar-header-text overflow-hidden">
-              <p id="display-sidebar-user" class="text-xs font-bold text-main truncate">Edwinjosney</p>
-              <p class="text-[10px] text-sub">Cuenta Trader</p>
-            </div>
-          </div>
-          <button onclick="cerrarSesion()" class="sidebar-header-text text-sub hover:text-rose-500 p-1.5 rounded-lg hover:bg-black/5 dark:hover:bg-white/5 transition" title="Cerrar Sesión">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
-          </button>
-        </div>
       </div>
     </aside>
 
@@ -433,11 +419,11 @@
 
         </div>
 
-        <!-- Fila Superior de Métricas -->
+        <!-- Fila Superior de Métricas (4 Tarjetas Simétricas) -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           
           <!-- Tarjeta 1: Payouts Cobrados -->
-          <div class="glass-card p-6 rounded-2xl flex flex-col justify-between space-y-3">
+          <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-3">
             <div class="flex items-center justify-between">
               <span class="text-xs font-bold text-sub uppercase tracking-wider flex items-center gap-1.5">
                 <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -461,10 +447,10 @@
           </div>
 
           <!-- Tarjeta 2: Beneficio Neto -->
-          <div class="glass-card p-6 rounded-2xl flex flex-col justify-between space-y-3">
+          <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-3">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-sub uppercase tracking-wider flex items-center gap-1">
-                <svg class="w-3.5 h-3.5 text-sub" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+              <span class="text-xs font-bold text-sub uppercase tracking-wider flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
                 <span id="titulo-tarjeta-beneficio">Beneficio neto</span>
               </span>
             </div>
@@ -479,103 +465,138 @@
 
             <div class="pt-2 border-t flex items-center justify-between text-xs" style="border-color: var(--border-color);">
               <span id="label-cobrado-resumen" class="text-sub">Cobrado acumulado:</span>
-              <span id="kpi-panel-cobrado-resumen" class="font-bold text-emerald-500 privacy-blur">$0.00</span>
+              <span id="kpi-panel-cobrado-resumen" class="font-bold text-emerald-500 font-mono privacy-blur">$0.00</span>
             </div>
           </div>
 
-          <!-- Columna: Invertido + Ratio -->
-          <div class="flex flex-col gap-4">
-            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between space-y-2">
-              <span class="text-[11px] font-bold text-sub uppercase tracking-wider flex items-center gap-1.5">
-                <svg class="w-3.5 h-3.5 text-sub" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
-                Invertido en cuentas
+          <!-- Tarjeta 3: Invertido en Cuentas -->
+          <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-sub uppercase tracking-wider flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                <span>Invertido en cuentas</span>
               </span>
+            </div>
+
+            <div>
+              <div id="kpi-panel-invertido" class="text-3xl font-black text-main font-mono privacy-blur">$0.00</div>
+              <p id="kpi-panel-cuentas-info" class="text-xs text-sub mt-1">0 compras / gastos registrados</p>
+            </div>
+
+            <div class="pt-2 border-t flex items-center justify-between text-xs" style="border-color: var(--border-color);">
+              <span class="text-sub">Costo prom. por cuenta:</span>
+              <span id="kpi-panel-costo-prom" class="font-bold text-blue-500 font-mono privacy-blur">$0.00</span>
+            </div>
+          </div>
+
+          <!-- Tarjeta 4: Capital Fondeado & Ratio -->
+          <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-sub uppercase tracking-wider flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                <span>Capital & Funding</span>
+              </span>
+              <span id="kpi-panel-ratio-eficiencia" class="px-2 py-0.5 rounded-full text-[10px] font-black bg-purple-500/10 text-purple-500 border border-purple-500/20 font-mono">0.00x Retorno</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2">
               <div>
-                <div id="kpi-panel-invertido" class="text-2xl font-black text-main font-mono privacy-blur">$0.00</div>
-                <p id="kpi-panel-cuentas-info" class="text-xs text-sub mt-0.5">0 cuentas · 0 activas</p>
+                <div id="kpi-panel-capital-fondeado" class="text-3xl font-black text-main font-mono privacy-blur">$0</div>
+                <p id="kpi-panel-capital-fondeado-sub" class="text-xs text-sub mt-1">Capital fondeado asignado</p>
+              </div>
+
+              <div class="relative w-12 h-12 shrink-0 flex items-center justify-center">
+                <svg class="w-full h-full transform -rotate-90" viewBox="0 0 36 36">
+                  <path class="text-slate-300 dark:text-slate-800" stroke-width="3.5" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                  <path id="circle-progress" class="text-purple-500 transition-all duration-700" stroke-dasharray="0, 100" stroke-width="3.5" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                </svg>
+                <span id="circle-ratio-label" class="absolute text-[10px] font-black text-main font-mono">0%</span>
               </div>
             </div>
 
-            <div class="glass-card p-5 rounded-2xl flex items-center justify-between space-x-3">
-              <div class="relative w-14 h-14 shrink-0 flex items-center justify-center">
-                <svg class="w-full h-full transform -rotate-90" viewBox="0 0 36 36">
-                  <path class="text-slate-300 dark:text-slate-800" stroke-width="3.5" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
-                  <path id="circle-progress" class="text-blue-500 transition-all duration-700" stroke-dasharray="0, 100" stroke-width="3.5" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
-                </svg>
-                <span id="circle-ratio-label" class="absolute text-[11px] font-black text-main">0%</span>
-              </div>
-              <div class="overflow-hidden">
-                <span class="text-[10px] font-bold text-sub uppercase tracking-wider block">Funding ratio</span>
-                <div id="kpi-funding-ratio" class="text-xl font-black text-main font-mono">0.0%</div>
-                <p id="kpi-funding-desc" class="text-[10px] text-sub mt-0.5 truncate">0 de 0 evaluaciones decididas</p>
-              </div>
+            <div class="pt-2 border-t flex items-center justify-between text-xs" style="border-color: var(--border-color);">
+              <span class="text-sub">Funding ratio:</span>
+              <span id="kpi-funding-ratio" class="font-bold text-main font-mono">0.0%</span>
             </div>
           </div>
 
         </div>
 
         <!-- SECCIÓN CALENDARIO -->
-        <div class="glass-card p-4 sm:p-6 rounded-2xl space-y-5">
+        <div class="glass-card p-4 sm:p-6 rounded-2xl space-y-4">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <h3 class="text-base font-extrabold text-main">Calendario</h3>
-              <p class="text-xs text-sub mt-0.5">Día a día y mes a mes • pulsa un mes de la lista para ver su calendario</p>
-            </div>
-
-            <div class="flex items-center p-1 rounded-xl border text-xs font-semibold" style="background-color: var(--bg-input); border-color: var(--border-color);">
-              <button onclick="cambiarFiltroCal('payouts')" id="cal-filter-payouts" class="px-3 py-1.5 rounded-lg text-sub hover:text-main transition">Payouts</button>
-              <button onclick="cambiarFiltroCal('gastos')" id="cal-filter-gastos" class="px-3 py-1.5 rounded-lg text-sub hover:text-main transition">Gastos</button>
-              <button onclick="cambiarFiltroCal('neto')" id="cal-filter-neto" class="px-3 py-1.5 rounded-lg bg-blue-600 text-white transition shadow-sm">Beneficio neto</button>
-            </div>
-          </div>
-
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t" style="border-color: var(--border-color);">
             <div class="flex items-center gap-3">
-              <div class="flex items-center gap-1">
-                <button onclick="navegarMes(-1)" class="p-1.5 glass-card rounded-lg hover:text-main text-sub transition">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-                </button>
-                <h4 id="cal-mes-nombre" class="text-sm font-bold text-main px-2 min-w-[140px] text-center">Noviembre 2026</h4>
-                <button onclick="navegarMes(1)" class="p-1.5 glass-card rounded-lg hover:text-main text-sub transition">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                </button>
+              <div>
+                <h3 class="text-base font-extrabold text-main">Calendario</h3>
+                <p class="text-xs text-sub mt-0.5">Día a día y mes a mes • pulsa un mes de la lista para ver su calendario</p>
               </div>
-              <button onclick="irAMesActual()" class="px-2.5 py-1 text-xs font-bold rounded-lg glass-card text-sub hover:text-main transition">Hoy</button>
             </div>
 
             <div class="flex items-center gap-2">
-              <span class="text-xs text-sub">Total del mes:</span>
-              <span id="cal-total-mes" class="text-base font-black font-mono text-emerald-500 privacy-blur">$0.00</span>
+              <div class="flex items-center p-1 rounded-xl border text-xs font-semibold" style="background-color: var(--bg-input); border-color: var(--border-color);">
+                <button onclick="cambiarFiltroCal('payouts')" id="cal-filter-payouts" class="px-3 py-1.5 rounded-lg text-sub hover:text-main transition">Payouts</button>
+                <button onclick="cambiarFiltroCal('gastos')" id="cal-filter-gastos" class="px-3 py-1.5 rounded-lg text-sub hover:text-main transition">Gastos</button>
+                <button onclick="cambiarFiltroCal('neto')" id="cal-filter-neto" class="px-3 py-1.5 rounded-lg bg-blue-600 text-white transition shadow-sm">Beneficio neto</button>
+              </div>
+
+              <!-- Botón Contraer / Expandir Calendario -->
+              <button id="btn-toggle-cal" onclick="toggleCalendario()" class="px-3 py-1.5 rounded-xl border text-xs font-bold text-sub hover:text-main hover:bg-black/5 dark:hover:bg-white/5 transition flex items-center gap-1.5 cursor-pointer shadow-sm" style="border-color: var(--border-color); background-color: var(--bg-input);" title="Contraer o expandir vista de calendario">
+                <span id="texto-toggle-cal">Contraer</span>
+                <svg id="icon-toggle-cal" class="w-3.5 h-3.5 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+              </button>
             </div>
           </div>
 
-          <div class="grid grid-cols-1 xl:grid-cols-4 gap-6">
-            <div class="xl:col-span-3">
-              <div class="grid grid-cols-7 gap-2 text-center text-[11px] font-bold text-sub pb-2">
-                <div>L</div>
-                <div>M</div>
-                <div>X</div>
-                <div>J</div>
-                <div>V</div>
-                <div>S-D</div>
-                <div class="text-blue-500">SEMANA</div>
+          <!-- Contenedor expandible/contraíble del calendario -->
+          <div id="cal-cuerpo-expandible" class="space-y-4 transition-all duration-300">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t" style="border-color: var(--border-color);">
+              <div class="flex items-center gap-3">
+                <div class="flex items-center gap-1">
+                  <button onclick="navegarMes(-1)" class="p-1.5 glass-card rounded-lg hover:text-main text-sub transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                  </button>
+                  <h4 id="cal-mes-nombre" class="text-sm font-bold text-main px-2 min-w-[140px] text-center">Noviembre 2026</h4>
+                  <button onclick="navegarMes(1)" class="p-1.5 glass-card rounded-lg hover:text-main text-sub transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+                <button onclick="irAMesActual()" class="px-2.5 py-1 text-xs font-bold rounded-lg glass-card text-sub hover:text-main transition">Hoy</button>
               </div>
-              <div id="cal-dias-grid" class="grid grid-cols-7 gap-1.5 sm:gap-2"></div>
+
+              <div class="flex items-center gap-2">
+                <span class="text-xs text-sub">Total del mes:</span>
+                <span id="cal-total-mes" class="text-base font-black font-mono text-emerald-500 privacy-blur">$0.00</span>
+              </div>
             </div>
 
-            <div class="glass-card p-4 rounded-xl space-y-3">
-              <div class="flex justify-between items-center pb-2 border-b" style="border-color: var(--border-color);">
-                <div class="flex items-center gap-1.5">
-                  <button onclick="navegarAnio(-1)" class="text-sub hover:text-main text-xs font-bold px-1">‹</button>
-                  <span id="cal-anio-label" class="text-xs font-bold text-main">2026</span>
-                  <button onclick="navegarAnio(1)" class="text-sub hover:text-main text-xs font-bold px-1">›</button>
+            <div class="grid grid-cols-1 xl:grid-cols-4 gap-6">
+              <div class="xl:col-span-3">
+                <div class="grid grid-cols-7 gap-2 text-center text-[11px] font-bold text-sub pb-2">
+                  <div>L</div>
+                  <div>M</div>
+                  <div>X</div>
+                  <div>J</div>
+                  <div>V</div>
+                  <div>S-D</div>
+                  <div class="text-blue-500">SEMANA</div>
                 </div>
-                <div class="text-right">
-                  <span class="text-[10px] text-sub block">Total 2026</span>
-                  <span id="cal-total-anio" class="text-xs font-black font-mono text-rose-500 privacy-blur">$0.00</span>
-                </div>
+                <div id="cal-dias-grid" class="grid grid-cols-7 gap-1.5 sm:gap-2"></div>
               </div>
-              <div id="cal-lista-meses" class="space-y-1.5"></div>
+
+              <div class="glass-card p-4 rounded-xl space-y-3">
+                <div class="flex justify-between items-center pb-2 border-b" style="border-color: var(--border-color);">
+                  <div class="flex items-center gap-1.5">
+                    <button onclick="navegarAnio(-1)" class="text-sub hover:text-main text-xs font-bold px-1">‹</button>
+                    <span id="cal-anio-label" class="text-xs font-bold text-main">2026</span>
+                    <button onclick="navegarAnio(1)" class="text-sub hover:text-main text-xs font-bold px-1">›</button>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-[10px] text-sub block">Total 2026</span>
+                    <span id="cal-total-anio" class="text-xs font-black font-mono text-rose-500 privacy-blur">$0.00</span>
+                  </div>
+                </div>
+                <div id="cal-lista-meses" class="space-y-1.5"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -1606,14 +1627,8 @@
       document.getElementById('app-container').classList.remove('hidden');
       const infoUser = formatearNombreUsuario(usuarioId);
       
-      const elSidebarUser = document.getElementById('display-sidebar-user');
-      if (elSidebarUser) elSidebarUser.textContent = infoUser.nombre;
-
       const elAvatarInitials = document.getElementById('avatar-circle-initials');
       if (elAvatarInitials) elAvatarInitials.textContent = infoUser.iniciales;
-
-      const elSidebarAvatar = document.getElementById('sidebar-avatar-initials');
-      if (elSidebarAvatar) elSidebarAvatar.textContent = infoUser.iniciales;
 
       const elMenuInitials = document.getElementById('menu-avatar-initials');
       if (elMenuInitials) elMenuInitials.textContent = infoUser.iniciales;
@@ -1829,6 +1844,41 @@
         }
         await Promise.all(promises);
         actualizarBotonesBorrarSeleccionados();
+        actualizarTodo();
+      };
+
+      window.renombrarEmpresa = async function(nombreActual) {
+        const usuarioId = currentUser || localStorage.getItem('prop_logged_user');
+        if (!usuarioId) return;
+
+        const nuevoNombre = prompt(`Renombrar o unificar empresa "${nombreActual}":\n\nIngresa el nombre corregido (por ejemplo: "Lucid Trading"). Si ya existen otras cuentas o registros con ese nombre, se unificarán automáticamente:`, nombreActual);
+        if (!nuevoNombre || !nuevoNombre.trim() || nuevoNombre.trim() === nombreActual.trim()) return;
+
+        const target = nuevoNombre.trim();
+        const promises = [];
+
+        cuentasList.forEach(c => {
+          if ((c.empresa || '').trim().toLowerCase() === nombreActual.trim().toLowerCase()) {
+            promises.push(update(ref(db, `usuarios/${usuarioId}/cuentas/${c.idKey}`), { empresa: target }));
+          }
+        });
+
+        registrosList.forEach(r => {
+          if ((r.firma || '').trim().toLowerCase() === nombreActual.trim().toLowerCase()) {
+            promises.push(update(ref(db, `usuarios/${usuarioId}/registros/${r.idKey}`), { firma: target }));
+          }
+        });
+
+        if (promises.length === 0) {
+          alert("No se encontraron registros o cuentas asociadas.");
+          return;
+        }
+
+        await Promise.all(promises);
+        if (filtroEmpresaActiva && filtroEmpresaActiva.toLowerCase() === nombreActual.trim().toLowerCase()) {
+          filtroEmpresaActiva = target;
+        }
+        renderizarPillsEmpresas();
         actualizarTodo();
       };
 
@@ -2048,17 +2098,31 @@
         }
       }
 
+      // Tarjeta 3: Costo promedio por cuenta (métrica contable clave)
+      const costoPa = aprobadas > 0 ? (totalInvertido / aprobadas) : (cuentas.length > 0 ? (totalInvertido / cuentas.length) : totalInvertido);
+      const kpiCostoProm = document.getElementById('kpi-panel-costo-prom');
+      if (kpiCostoProm) kpiCostoProm.textContent = formatearMoneda(costoPa);
+
+      // Tarjeta 4: Capital fondeado en gestión y ratio de retorno
+      const capitalFondeadoTotal = cuentas
+        .filter(c => c.estado === 'Fondeada Sim' || c.estado === 'Fondeada Live')
+        .reduce((acc, c) => acc + Number(c.tamano || 0), 0);
+      const kpiCapFondeado = document.getElementById('kpi-panel-capital-fondeado');
+      if (kpiCapFondeado) kpiCapFondeado.textContent = `$${capitalFondeadoTotal.toLocaleString('en-US')}`;
+
+      const ratioEf = totalInvertido > 0 ? (totalPayouts / totalInvertido).toFixed(2) : (totalPayouts > 0 ? '∞' : '0.00');
+      const kpiRatioEf = document.getElementById('kpi-panel-ratio-eficiencia');
+      if (kpiRatioEf) kpiRatioEf.textContent = `${ratioEf}x Retorno`;
+
       renderizarCalendario();
       renderizarPorEmpresa();
       renderizarTarjetasCuentas();
       renderizarTablaPayouts();
       renderizarTablaRegistros();
 
-      const ratioEf = totalInvertido > 0 ? (totalPayouts / totalInvertido).toFixed(2) : (totalPayouts > 0 ? '∞' : '0.00');
       const anRatio = document.getElementById('an-ratio-eficiencia');
       if (anRatio) anRatio.textContent = `${ratioEf}x`;
 
-      const costoPa = aprobadas > 0 ? (totalInvertido / aprobadas) : totalInvertido;
       const anCosto = document.getElementById('an-costo-promedio-pa');
       if (anCosto) anCosto.textContent = formatearMoneda(costoPa);
 
@@ -2163,6 +2227,16 @@
     }
 
     // CALENDARIO
+    window.toggleCalendario = function() {
+      const cuerpo = document.getElementById('cal-cuerpo-expandible');
+      const txt = document.getElementById('texto-toggle-cal');
+      const icon = document.getElementById('icon-toggle-cal');
+      if (!cuerpo) return;
+      const isHidden = cuerpo.classList.toggle('hidden');
+      if (txt) txt.textContent = isHidden ? 'Expandir' : 'Contraer';
+      if (icon) icon.classList.toggle('rotate-180', isHidden);
+    };
+
     window.cambiarFiltroCal = function(filtro) {
       calFiltroTipo = filtro;
       ['payouts', 'gastos', 'neto'].forEach(f => {
@@ -2426,10 +2500,13 @@
           </td>
           <td class="py-3.5 px-3 text-center">
             <div class="flex items-center justify-center gap-1.5">
-              <button onclick="seleccionarFiltroEmpresa('${item.nombre}')" class="p-1 text-sub hover:text-blue-500 rounded hover:bg-blue-500/10 transition" title="Filtrar movimientos de ${item.nombre}">
+              <button onclick="seleccionarFiltroEmpresa('${item.nombre}')" class="p-1.5 text-sub hover:text-blue-500 rounded-lg hover:bg-blue-500/10 transition cursor-pointer" title="Filtrar movimientos de ${item.nombre}">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
               </button>
-              <button onclick="eliminarRegistrosEmpresa('${item.nombre}')" class="p-1 text-sub hover:text-rose-500 rounded hover:bg-rose-500/10 transition" title="Borrar registros contables de ${item.nombre}">
+              <button onclick="renombrarEmpresa('${item.nombre}')" class="p-1.5 text-sub hover:text-amber-500 rounded-lg hover:bg-amber-500/10 transition cursor-pointer" title="Renombrar o unificar empresa con otra">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+              </button>
+              <button onclick="eliminarRegistrosEmpresa('${item.nombre}')" class="p-1.5 text-sub hover:text-rose-500 rounded-lg hover:bg-rose-500/10 transition cursor-pointer" title="Borrar registros contables de ${item.nombre}">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </div>
