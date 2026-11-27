@@ -141,7 +141,7 @@
         </div>
         <div>
           <h2 class="text-2xl font-black tracking-tight text-main">PROPTRACKER</h2>
-          <p class="text-xs text-sub font-medium">Tracker para traders</p>
+          <p class="text-xs text-sub font-medium">Control Institucional para Traders</p>
         </div>
       </div>
 
@@ -183,6 +183,7 @@
             <div class="sidebar-header-text">
               <div class="flex items-center gap-2">
                 <span class="font-extrabold text-base text-main tracking-wide">PropTracker</span>
+                <span class="text-[10px] bg-blue-500/20 text-blue-500 px-1.5 py-0.5 rounded font-bold border border-blue-500/30">PRO</span>
               </div>
               <p class="text-[11px] text-sub font-medium truncate">Edwin Josney</p>
             </div>
@@ -233,6 +234,7 @@
               <svg class="w-4 h-4 shrink-0 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
               <span class="sidebar-text font-bold">Estrategia</span>
             </div>
+            <span class="sidebar-badge text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-500 font-bold border border-emerald-500/20">Forward</span>
           </button>
         </div>
 
@@ -1040,9 +1042,9 @@
         <div>
           <label class="text-xs font-bold text-main block mb-2">Empresa</label>
           <div id="grid-empresas-selector" class="grid grid-cols-3 gap-2">
-            <button type="button" onclick="seleccionarEmpresa('Lucid')" data-empresa="Lucid" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
+            <button type="button" onclick="seleccionarEmpresa('Lucid Trading')" data-empresa="Lucid Trading" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
               <span class="w-5 h-5 rounded-md bg-blue-600/30 text-blue-500 text-[10px] font-black flex items-center justify-center">L</span>
-              <span class="text-xs font-semibold text-main">Lucid</span>
+              <span class="text-xs font-semibold text-main">Lucid Trading</span>
             </button>
             <button type="button" onclick="seleccionarEmpresa('Tradeify')" data-empresa="Tradeify" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
               <span class="w-5 h-5 rounded-md bg-emerald-600/30 text-emerald-500 text-[10px] font-black flex items-center justify-center">T</span>
@@ -1052,11 +1054,11 @@
               <span class="w-5 h-5 rounded-md bg-amber-600/30 text-amber-500 text-[10px] font-black flex items-center justify-center">TS</span>
               <span class="text-xs font-semibold text-main">TopStep</span>
             </button>
-            <button type="button" onclick="seleccionarEmpresa('Apex')" data-empresa="Apex" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
+            <button type="button" onclick="seleccionarEmpresa('Apex Trader Funding')" data-empresa="Apex Trader Funding" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
               <span class="w-5 h-5 rounded-md bg-purple-600/30 text-purple-500 text-[10px] font-black flex items-center justify-center">A</span>
               <span class="text-xs font-semibold text-main">Apex</span>
             </button>
-            <button type="button" onclick="seleccionarEmpresa('MFF')" data-empresa="MFF" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
+            <button type="button" onclick="seleccionarEmpresa('MyFundedFutures')" data-empresa="MyFundedFutures" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
               <span class="w-5 h-5 rounded-md bg-amber-500/30 text-amber-500 text-[10px] font-black flex items-center justify-center">M</span>
               <span class="text-xs font-semibold text-main">MFF</span>
             </button>
@@ -1064,7 +1066,7 @@
               <span class="w-5 h-5 rounded-md bg-cyan-600/30 text-cyan-500 text-[10px] font-black flex items-center justify-center">F</span>
               <span class="text-xs font-semibold text-main">FTMO</span>
             </button>
-            <button type="button" onclick="seleccionarEmpresa('TakeProfit')" data-empresa="TakeProfit" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
+            <button type="button" onclick="seleccionarEmpresa('Take Profit')" data-empresa="Take Profit" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
               <span class="w-5 h-5 rounded-md bg-rose-600/30 text-rose-500 text-[10px] font-black flex items-center justify-center">TP</span>
               <span class="text-xs font-semibold text-main">Take Profit</span>
             </button>
@@ -1076,7 +1078,7 @@
               <span class="w-5 h-5 rounded-md bg-indigo-600/30 text-indigo-500 text-[10px] font-black flex items-center justify-center">FN</span>
               <span class="text-xs font-semibold text-main">FundedNext</span>
             </button>
-            <button type="button" onclick="seleccionarEmpresa('AlphaFutures')" data-empresa="AlphaFutures" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
+            <button type="button" onclick="seleccionarEmpresa('Alpha Futures')" data-empresa="Alpha Futures" class="empresa-btn p-2 rounded-xl border glass-card hover:border-blue-500 flex items-center gap-2 text-left transition">
               <span class="w-5 h-5 rounded-md bg-emerald-500/30 text-emerald-500 text-[10px] font-black flex items-center justify-center">α</span>
               <span class="text-xs font-semibold text-main">Alpha</span>
             </button>
@@ -1089,7 +1091,8 @@
               <span class="text-xs font-semibold text-main">Otra</span>
             </button>
           </div>
-          <input type="hidden" id="nc-empresa-val" value="Lucid" required>
+          <input type="text" id="nc-empresa-otra-input" placeholder="Escribe el nombre de la empresa..." class="w-full glass-input rounded-xl p-2.5 text-xs mt-2 hidden">
+          <input type="hidden" id="nc-empresa-val" value="Lucid Trading" required>
         </div>
 
         <div>
@@ -1154,7 +1157,8 @@
         </div>
         <div>
           <label class="text-xs font-semibold text-sub block mb-1">Firma / Prop Firm</label>
-          <input type="text" id="p-firma" placeholder="Ej. Lucid Trading" required class="w-full glass-input rounded-xl p-2.5 text-xs">
+          <input type="text" id="p-firma" list="lista-sugerencias-firmas" placeholder="Ej. Lucid Trading" required class="w-full glass-input rounded-xl p-2.5 text-xs">
+          <datalist id="lista-sugerencias-firmas"></datalist>
         </div>
         <div>
           <label class="text-xs font-semibold text-sub block mb-1">ID de Cuenta (opcional)</label>
@@ -1220,6 +1224,56 @@
       const nom = clean.charAt(0).toUpperCase() + clean.slice(1);
       const ini = clean.length >= 2 ? clean.slice(0, 2).toUpperCase() : clean.toUpperCase();
       return { nombre: nom, iniciales: ini };
+    }
+
+    // Normalizador y unificador inteligente de empresas de fondeo
+    function normalizarNombreEmpresa(raw) {
+      if (!raw || typeof raw !== 'string') return 'Otra';
+      const clean = raw.trim();
+      if (!clean) return 'Otra';
+      const lower = clean.toLowerCase();
+
+      // Mapeo inteligente de empresas conocidas (evita duplicados por sufijos, mayúsculas o erratas)
+      if (lower.startsWith('lucid') || lower.includes('lucid')) {
+        return 'Lucid Trading';
+      }
+      if (lower.includes('topstep') || lower === 'ts') {
+        return 'TopStep';
+      }
+      if (lower.includes('apex')) {
+        return 'Apex Trader Funding';
+      }
+      if (lower.includes('tradeify')) {
+        return 'Tradeify';
+      }
+      if (lower.includes('mff') || lower.includes('myfundedfutures') || lower.includes('my funded')) {
+        return 'MyFundedFutures';
+      }
+      if (lower === 'ftmo' || lower.includes('ftmo')) {
+        return 'FTMO';
+      }
+      if (lower.includes('takeprofit') || lower.includes('take profit')) {
+        return 'Take Profit';
+      }
+      if (lower.includes('bulenox')) {
+        return 'Bulenox';
+      }
+      if (lower.includes('fundednext') || lower.includes('funded next')) {
+        return 'FundedNext';
+      }
+      if (lower.includes('alpha') || lower.includes('alphap')) {
+        return 'Alpha Futures';
+      }
+      if (lower.includes('earn2trade') || lower.includes('earn 2 trade')) {
+        return 'Earn2Trade';
+      }
+
+      // Si es una empresa personalizada: limpiar dobles espacios y aplicar formato capitalizado
+      return clean
+        .replace(/\s+/g, ' ')
+        .split(' ')
+        .map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
+        .join(' ');
     }
 
     function aplicarTema(tema) {
@@ -1422,21 +1476,34 @@
       }
 
       const empresasSet = new Set();
-      cuentasList.forEach(c => { if(c.empresa) empresasSet.add(c.empresa); });
-      registrosList.forEach(r => { if(r.firma) empresasSet.add(r.firma); });
+      cuentasList.forEach(c => { if(c.empresa) empresasSet.add(normalizarNombreEmpresa(c.empresa)); });
+      registrosList.forEach(r => { if(r.firma) empresasSet.add(normalizarNombreEmpresa(r.firma)); });
 
       Array.from(container.children).forEach(child => {
         if (child.id !== 'p-pill-todas') container.removeChild(child);
       });
 
-      empresasSet.forEach(emp => {
+      const listaOrdenada = Array.from(empresasSet).sort((a, b) => a.localeCompare(b));
+
+      listaOrdenada.forEach(emp => {
         const btn = document.createElement('button');
-        const isActive = filtroEmpresaActiva === emp;
+        const isActive = filtroEmpresaActiva !== 'todas' && normalizarNombreEmpresa(filtroEmpresaActiva) === emp;
         btn.onclick = () => seleccionarFiltroEmpresa(emp);
         btn.className = `flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition shadow-sm ${isActive ? 'bg-blue-600 text-white' : 'glass-card text-sub hover:text-main'}`;
         btn.innerHTML = `<span class="w-2 h-2 rounded-full ${isActive ? 'bg-white' : 'bg-blue-500'}"></span> ${emp}`;
         container.appendChild(btn);
       });
+
+      // Actualizar sugerencias de empresas en modal de payouts
+      const datalist = document.getElementById('lista-sugerencias-firmas');
+      if (datalist) {
+        datalist.innerHTML = '';
+        listaOrdenada.forEach(emp => {
+          const opt = document.createElement('option');
+          opt.value = emp;
+          datalist.appendChild(opt);
+        });
+      }
     }
 
     function sincronizarBotonesBrutoNeto() {
@@ -1641,10 +1708,38 @@
       const registrosRef = ref(db, `usuarios/${usuarioId}/registros`);
       const journalRef = ref(db, `usuarios/${usuarioId}/journal`);
 
+      function autoUnificarEmpresas() {
+        if (!usuarioId) return;
+        let huboCambios = false;
+        cuentasList.forEach(c => {
+          const norm = normalizarNombreEmpresa(c.empresa);
+          if (c.empresa && c.empresa !== norm) {
+            update(ref(db, `usuarios/${usuarioId}/cuentas/${c.idKey}`), { empresa: norm });
+            c.empresa = norm;
+            huboCambios = true;
+          }
+        });
+
+        registrosList.forEach(r => {
+          const norm = normalizarNombreEmpresa(r.firma);
+          if (r.firma && r.firma !== norm) {
+            update(ref(db, `usuarios/${usuarioId}/registros/${r.idKey}`), { firma: norm });
+            r.firma = norm;
+            huboCambios = true;
+          }
+        });
+
+        if (huboCambios) {
+          renderizarPillsEmpresas();
+          actualizarTodo();
+        }
+      }
+
       onValue(cuentasRef, (snap) => {
         const data = snap.val();
         cuentasList = [];
         if (data) Object.keys(data).forEach(k => cuentasList.push({ idKey: k, ...data[k] }));
+        autoUnificarEmpresas();
         renderizarPillsEmpresas();
         actualizarTodo();
       });
@@ -1653,6 +1748,7 @@
         const data = snap.val();
         registrosList = [];
         if (data) Object.keys(data).forEach(k => registrosList.push({ idKey: k, ...data[k] }));
+        autoUnificarEmpresas();
         renderizarPillsEmpresas();
         actualizarTodo();
       });
@@ -1672,8 +1768,18 @@
         const selectedBtn = document.querySelector(`.empresa-btn[data-empresa="${emp}"]`);
         if (selectedBtn) selectedBtn.classList.add('border-blue-500', 'bg-blue-600/10');
         document.getElementById('nc-empresa-val').value = emp;
+
+        const otraInput = document.getElementById('nc-empresa-otra-input');
+        if (otraInput) {
+          if (emp === 'Otra') {
+            otraInput.classList.remove('hidden');
+            otraInput.focus();
+          } else {
+            otraInput.classList.add('hidden');
+          }
+        }
       };
-      seleccionarEmpresa('Lucid');
+      seleccionarEmpresa('Lucid Trading');
 
       window.seleccionarTipoCuenta = function(tipo) {
         const btnE = document.getElementById('btn-tipo-eval');
@@ -1690,7 +1796,13 @@
 
       document.getElementById('form-nueva-cuenta').addEventListener('submit', async (e) => {
         e.preventDefault();
-        const empresa = document.getElementById('nc-empresa-val').value;
+        let empresa = document.getElementById('nc-empresa-val').value;
+        const otraInput = document.getElementById('nc-empresa-otra-input');
+        if (empresa === 'Otra' && otraInput && otraInput.value.trim()) {
+          empresa = otraInput.value.trim();
+        }
+        empresa = normalizarNombreEmpresa(empresa);
+
         const tipo = document.getElementById('nc-tipo-val').value;
         const cuentaId = document.getElementById('nc-id').value.trim();
         const fecha = document.getElementById('nc-fecha').value;
@@ -1712,13 +1824,29 @@
 
         document.getElementById('form-nueva-cuenta').reset();
         document.getElementById('nc-fecha').value = new Date().toISOString().split('T')[0];
+        if (otraInput) otraInput.classList.add('hidden');
+        seleccionarEmpresa('Lucid Trading');
         cerrarDrawerNuevaCuenta();
       });
+
+      // Auto-completar empresa si se introduce una ID de cuenta registrada
+      const pCuentaInput = document.getElementById('p-cuenta-id');
+      if (pCuentaInput) {
+        pCuentaInput.addEventListener('input', (e) => {
+          const val = e.target.value.trim().toLowerCase();
+          if (!val) return;
+          const match = cuentasList.find(c => c.cuentaId && c.cuentaId.toLowerCase() === val);
+          if (match && match.empresa) {
+            const pFirma = document.getElementById('p-firma');
+            if (pFirma) pFirma.value = normalizarNombreEmpresa(match.empresa);
+          }
+        });
+      }
 
       document.getElementById('form-payout').addEventListener('submit', async (e) => {
         e.preventDefault();
         const fecha = document.getElementById('p-fecha').value;
-        const firma = document.getElementById('p-firma').value.trim();
+        const firma = normalizarNombreEmpresa(document.getElementById('p-firma').value.trim());
         const cuentaId = document.getElementById('p-cuenta-id').value.trim();
         const monto = parseFloat(document.getElementById('p-monto').value);
         const concepto = document.getElementById('p-concepto').value.trim();
@@ -1821,12 +1949,13 @@
       };
 
       window.eliminarRegistrosEmpresa = async function(empresa) {
-        const regsEmp = registrosList.filter(r => (r.firma || 'Otra').trim().toLowerCase() === empresa.trim().toLowerCase());
+        const normEmpresa = normalizarNombreEmpresa(empresa);
+        const regsEmp = registrosList.filter(r => normalizarNombreEmpresa(r.firma || 'Otra') === normEmpresa);
         if (regsEmp.length === 0) {
-          alert(`No hay registros contables asociados a "${empresa}".`);
+          alert(`No hay registros contables asociados a "${normEmpresa}".`);
           return;
         }
-        if (!confirm(`¿Deseas eliminar TODOS los registros contables (${regsEmp.length} movimiento(s)) de "${empresa}"?`)) return;
+        if (!confirm(`¿Deseas eliminar TODOS los registros contables (${regsEmp.length} movimiento(s)) de "${normEmpresa}"?`)) return;
 
         const promises = [];
         for (const r of regsEmp) {
@@ -1852,17 +1981,18 @@
         const nuevoNombre = prompt(`Renombrar o unificar empresa "${nombreActual}":\n\nIngresa el nombre corregido (por ejemplo: "Lucid Trading"). Si ya existen otras cuentas o registros con ese nombre, se unificarán automáticamente:`, nombreActual);
         if (!nuevoNombre || !nuevoNombre.trim() || nuevoNombre.trim() === nombreActual.trim()) return;
 
-        const target = nuevoNombre.trim();
+        const target = normalizarNombreEmpresa(nuevoNombre.trim());
+        const normActual = normalizarNombreEmpresa(nombreActual);
         const promises = [];
 
         cuentasList.forEach(c => {
-          if ((c.empresa || '').trim().toLowerCase() === nombreActual.trim().toLowerCase()) {
+          if (normalizarNombreEmpresa(c.empresa || '') === normActual) {
             promises.push(update(ref(db, `usuarios/${usuarioId}/cuentas/${c.idKey}`), { empresa: target }));
           }
         });
 
         registrosList.forEach(r => {
-          if ((r.firma || '').trim().toLowerCase() === nombreActual.trim().toLowerCase()) {
+          if (normalizarNombreEmpresa(r.firma || '') === normActual) {
             promises.push(update(ref(db, `usuarios/${usuarioId}/registros/${r.idKey}`), { firma: target }));
           }
         });
@@ -1873,7 +2003,7 @@
         }
 
         await Promise.all(promises);
-        if (filtroEmpresaActiva && filtroEmpresaActiva.toLowerCase() === nombreActual.trim().toLowerCase()) {
+        if (filtroEmpresaActiva && normalizarNombreEmpresa(filtroEmpresaActiva) === normActual) {
           filtroEmpresaActiva = target;
         }
         renderizarPillsEmpresas();
@@ -1892,7 +2022,7 @@
       const ahora = new Date();
       return registrosList.filter(r => {
         if (filtroEmpresaActiva !== 'todas') {
-          if ((r.firma || '').toLowerCase() !== filtroEmpresaActiva.toLowerCase()) return false;
+          if (normalizarNombreEmpresa(r.firma || '') !== normalizarNombreEmpresa(filtroEmpresaActiva)) return false;
         }
 
         if (!r.fecha) return true;
@@ -1912,7 +2042,7 @@
     function obtenerCuentasFiltradas() {
       return cuentasList.filter(c => {
         if (filtroEmpresaActiva !== 'todas') {
-          if ((c.empresa || '').toLowerCase() !== filtroEmpresaActiva.toLowerCase()) return false;
+          if (normalizarNombreEmpresa(c.empresa || '') !== normalizarNombreEmpresa(filtroEmpresaActiva)) return false;
         }
         return true;
       });
@@ -2314,7 +2444,7 @@
               const movsDia = registrosList.filter(r => {
                 if (r.fecha !== fStr) return false;
                 if (filtroEmpresaActiva !== 'todas') {
-                  return (r.firma || '').toLowerCase() === filtroEmpresaActiva.toLowerCase();
+                  return normalizarNombreEmpresa(r.firma || '') === normalizarNombreEmpresa(filtroEmpresaActiva);
                 }
                 return true;
               });
@@ -2403,7 +2533,7 @@
         let mGastos = 0, mPayouts = 0;
         registrosList.forEach(r => {
           if (!r.fecha) return;
-          if (filtroEmpresaActiva !== 'todas' && (r.firma || '').toLowerCase() !== filtroEmpresaActiva.toLowerCase()) return;
+          if (filtroEmpresaActiva !== 'todas' && normalizarNombreEmpresa(r.firma || '') !== normalizarNombreEmpresa(filtroEmpresaActiva)) return;
           const [a, m] = r.fecha.split('-').map(Number);
           if (a === anio && m === (mIdx + 1)) {
             if (r.tipo === 'gasto') mGastos += Number(r.monto || 0);
@@ -2448,7 +2578,7 @@
       const empresasMap = {};
 
       registrosList.forEach(r => {
-        const emp = (r.firma || 'Otra').trim();
+        const emp = normalizarNombreEmpresa(r.firma || 'Otra');
         if (!empresasMap[emp]) empresasMap[emp] = { nombre: emp, cuentas: 0, activas: 0, quemadas: 0, invertido: 0, cobrado: 0 };
         const m = Number(r.monto || 0);
         if (r.tipo === 'gasto') empresasMap[emp].invertido += m;
@@ -2456,14 +2586,14 @@
       });
 
       cuentasList.forEach(c => {
-        const emp = (c.empresa || 'Otra').trim();
+        const emp = normalizarNombreEmpresa(c.empresa || 'Otra');
         if (!empresasMap[emp]) empresasMap[emp] = { nombre: emp, cuentas: 0, activas: 0, quemadas: 0, invertido: 0, cobrado: 0 };
         empresasMap[emp].cuentas++;
         if (c.estado === 'Quemada') empresasMap[emp].quemadas++;
         else empresasMap[emp].activas++;
       });
 
-      const lista = Object.values(empresasMap);
+      const lista = Object.values(empresasMap).sort((a, b) => a.nombre.localeCompare(b.nombre));
       if (lista.length === 0) {
         tbody.innerHTML = `<tr><td colspan="8" class="py-6 text-center text-sub">No hay cuentas ni registros contables aún. Haz clic en <strong>+ Nuevo</strong> para añadir la primera.</td></tr>`;
         return;
@@ -2544,6 +2674,7 @@
       }
 
       filtradas.forEach(c => {
+        const normEmp = normalizarNombreEmpresa(c.empresa || 'Otra');
         let badgeColor = "bg-amber-500/10 text-amber-500 border-amber-500/30";
         if (c.estado === 'Fondeada Sim') badgeColor = "bg-blue-500/10 text-blue-500 border-blue-500/30";
         if (c.estado === 'Fondeada Live') badgeColor = "bg-emerald-500/10 text-emerald-500 border-emerald-500/30";
@@ -2555,8 +2686,8 @@
           <div>
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-7 h-7 rounded-lg bg-blue-600/20 text-blue-500 font-black text-xs flex items-center justify-center">${c.empresa.charAt(0)}</span>
-                <span class="font-bold text-main text-sm">${c.empresa}</span>
+                <span class="w-7 h-7 rounded-lg bg-blue-600/20 text-blue-500 font-black text-xs flex items-center justify-center">${normEmp.charAt(0)}</span>
+                <span class="font-bold text-main text-sm">${normEmp}</span>
               </div>
               <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${badgeColor}">${c.estado}</span>
             </div>
@@ -2634,7 +2765,7 @@
             <input type="checkbox" onchange="toggleSeleccionarRegistro('${p.idKey}')" ${isSel ? 'checked' : ''} class="rounded cursor-pointer accent-blue-600 w-3.5 h-3.5">
           </td>
           <td class="p-4 font-mono text-sub">${p.fecha || '-'}</td>
-          <td class="p-4 font-bold text-main">${p.firma || '-'}</td>
+          <td class="p-4 font-bold text-main">${normalizarNombreEmpresa(p.firma || '-')}</td>
           <td class="p-4 font-mono text-sub">${p.cuentaId || '-'}</td>
           <td class="p-4 text-sub">${p.concepto || 'Retiro de beneficios'}</td>
           <td class="p-4 text-right font-mono font-black text-emerald-500 text-sm privacy-blur">+$${Number(p.monto || 0).toFixed(2)}</td>
@@ -2669,7 +2800,7 @@
       let lista = [...registrosList];
 
       if (filtroEmpresaActiva !== 'todas') {
-        lista = lista.filter(r => (r.firma || '').trim().toLowerCase() === filtroEmpresaActiva.trim().toLowerCase());
+        lista = lista.filter(r => normalizarNombreEmpresa(r.firma || '') === normalizarNombreEmpresa(filtroEmpresaActiva));
       }
 
       if (filtroTipoRegistros !== 'todos') {
@@ -2707,7 +2838,7 @@
           </td>
           <td class="py-3 px-3 font-mono text-sub">${r.fecha || '-'}</td>
           <td class="py-3 px-3">${tipoBadge}</td>
-          <td class="py-3 px-3 font-bold text-main">${r.firma || 'Otra'}</td>
+          <td class="py-3 px-3 font-bold text-main">${normalizarNombreEmpresa(r.firma || 'Otra')}</td>
           <td class="py-3 px-3 text-sub">${r.concepto || (isPayout ? 'Retiro de beneficios' : 'Compra de cuenta')}</td>
           <td class="py-3 px-3 text-right">${montoStr}</td>
           <td class="py-3 px-3 text-center">
@@ -2758,7 +2889,7 @@
       if (checkAllReg) {
         let visibleIds = registrosList.map(r => r.idKey);
         if (filtroEmpresaActiva !== 'todas') {
-          visibleIds = registrosList.filter(r => (r.firma || '').trim().toLowerCase() === filtroEmpresaActiva.trim().toLowerCase()).map(r => r.idKey);
+          visibleIds = registrosList.filter(r => normalizarNombreEmpresa(r.firma || '') === normalizarNombreEmpresa(filtroEmpresaActiva)).map(r => r.idKey);
         }
         if (filtroTipoRegistros !== 'todos') {
           visibleIds = registrosList.filter(r => r.tipo === filtroTipoRegistros).map(r => r.idKey);
@@ -2787,7 +2918,7 @@
     window.toggleSeleccionarTodosRegistros = function(checked) {
       let visible = [...registrosList];
       if (filtroEmpresaActiva !== 'todas') {
-        visible = visible.filter(r => (r.firma || '').trim().toLowerCase() === filtroEmpresaActiva.trim().toLowerCase());
+        visible = visible.filter(r => normalizarNombreEmpresa(r.firma || '') === normalizarNombreEmpresa(filtroEmpresaActiva));
       }
       if (filtroTipoRegistros !== 'todos') {
         visible = visible.filter(r => r.tipo === filtroTipoRegistros);
